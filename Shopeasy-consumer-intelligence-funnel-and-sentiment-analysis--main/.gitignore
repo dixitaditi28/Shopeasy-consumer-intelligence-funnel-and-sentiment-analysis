@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database backups
+*.bak
+
+# Power BI cache files
+*.pbix.local
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
